@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Where is the campus map? How do I find my classes? Show me the map.",
+    "answer": "Here is the complete BVM campus map. Core branches like CP/IT are mostly in the A & B Blocks. Mechanical is near the workshops, and the central library is right near the main entrance.\n\n![BVM Campus Map](/campus_map.jpg)"
+  },
+  {
+    "question": "What is the academic schedule or timetable?",
+    "answer": "As a fresher, your schedule is usually packed from 9 AM to 4 PM. Labs are in the afternoon. You can check the academic calendar and timetables by visiting the Academics section on the [BVM Official Website](https://www.bvmengineering.ac.in/)."
+  },
+  {
+    "question": "What are the placement records like at BVM?",
+    "answer": "BVM has excellent placement records! Companies like TCS, L&T, Evosys, and local giants visit every year. The average package for CP/IT usually hovers around 4-6 LPA, with highest packages going up to 12+ LPA. Check out the Training & Placement section on the [BVM Official Website](https://www.bvmengineering.ac.in/)."
+  },
+  {
+    "question": "Where can I find the syllabus for all branches? How to get the syllabus?",
+    "answer": "The syllabus follows GTU/Autonomous structures. You can find the detailed syllabus for all branches (Computer Engineering, IT, Electronics, Mechanical, Production, Civil, Electrical) right here: [BVM Department Syllabus Page](https://bvmengineering.ac.in/common_page1.aspx?page_id=7205)"
+  },
+  {
+    "question": "What cultural events and fests happen at BVM?",
+    "answer": "BVM is famous for 'Udaan' (the massive annual tech-fest) and the Annual Cultural Fest. There are also Garba nights during Navratri that you absolutely cannot miss! We have drama clubs, coding clubs, and music bands."
+  },
+  {
+    "question": "What is campus life like for a fresher?",
+    "answer": "Campus life at BVM is vibrant! The first year is all about exploring. Spend time at the canteen, join clubs like the GDSC or IEEE, and don't hesitate to ask seniors for help. The professors are strict about attendance (aim for 75%+), but the peer group is incredibly supportive."
+  },
+  {
+    "question": "What clubs are available for Computer Engineering (CP)? What are the computer branch clubs?",
+    "answer": "For Computer Engineering, we have some amazing active clubs! You can join the **MLSC Club** (Microsoft Learn Student Ambassadors), **AWS Cloud Club**, the **Soft Skill Club**, and the **Open Source Club**. They are great for building your resume and networking!"
+  },
+  {
+    "question": "What clubs are available for Information Technology (IT)?",
+    "answer": "For IT students, the major demo clubs are the **Google Developer Student Clubs (GDSC)**, **Web3 & Blockchain Club**, and the **Cybersecurity Society**. We will have official links for these soon!"
+  },
+  {
+    "question": "What clubs are available for Electronics (EC)?",
+    "answer": "For Electronics (EC), you can check out demo clubs like the **IEEE Student Branch**, the **Robotics & IoT Club**, and the **Embedded Systems Group**."
+  },
+  {
+    "question": "What clubs are available for Mechanical and Production Engineering?",
+    "answer": "Mechanical and Production students usually join demo clubs like the **SAE (Society of Automotive Engineers) Club**, the **Robotics & Automation Club**, and the **CAD/CAM Design Community**."
+  },
+  {
+    "question": "What clubs are available for Civil Engineering?",
+    "answer": "For Civil Engineering, the top demo clubs are the **IGBC (Indian Green Building Council) Student Chapter**, the **Civil Design Club**, and the **Structural Engineering Society**."
+  },
+  {
+    "question": "What clubs are available for Electrical Engineering?",
+    "answer": "Electrical Engineering students are highly active in demo clubs like the **IEEE Power & Energy Society**, the **EV (Electric Vehicle) Research Club**, and the **Renewable Energy Community**."
+  }
+]
